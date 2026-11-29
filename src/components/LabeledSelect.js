@@ -6,7 +6,7 @@ import { useTheme } from '../context/ThemeContext';
 
 export default function LabeledSelect({
   label,
-  options,
+  options = [],
   selectedValue,
   onSelect,
   placeholder = 'Seleccione...',
