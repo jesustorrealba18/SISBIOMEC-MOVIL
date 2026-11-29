@@ -67,29 +67,22 @@ Además: menú lateral (Drawer), tema claro/oscuro y navegación programática c
 
 Todas se instalan automáticamente con el comando de instalación (ver abajo).
 
-## Instalación y ejecución
+Instalación y ejecución
 
 ```bash
-# 1. Clonar el repositorio
+1. Clonar el repositorio
 git clone https://github.com/jesustorrealba18/SISBIOMEC-MOVIL.git
 cd SISBIOMEC-MOVIL
 
-# 2. Instalar las dependencias
+2. Instalar las dependencias
 npm install
 
-# 3. Iniciar el servidor de desarrollo
+3. Iniciar el servidor de desarrollo
 npx expo start
 ```
 
 Luego escanear el **QR** que aparece en la terminal con la app **Expo Go** (Android), o presionar `a` para abrir en un emulador.
 
-### Generar el APK (opcional)
-
-```bash
-npx eas-cli build --platform android --profile preview
-```
-
-Requiere cuenta gratuita en https://expo.dev. El perfil `preview` (ver `eas.json`) genera un `.apk` instalable directamente en el teléfono.
 
 ## Estructura del proyecto
 
